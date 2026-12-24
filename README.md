@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there, I'm JSLopez157 🔥
 
-<!--
-**JSLopez157/JSLopez157** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Writing more Elixir
 
-Here are some ideas to get you started:
+I'm a programmer. Lifelong learner.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## These days
+
+- 🧪 Exploring debugging
+- 📚 Learning JavaScript and TypeScript
+
+## Things I'm into
+
+- self-hosting
+- distributed systems
+- CLI design
+
+## Quick intro
+
+- 🌱 Learning Indonesian and Catalan
+- 🗣️ Speaks Romanian & French
+
+## Daily drivers
+
+- C++ & Python, JavaScript, Lua, TypeScript & React, Python & FastAPI
+
+## Away from the keyboard
+
+- Never far from astronomy
+- Collecting hobbies faster than time
